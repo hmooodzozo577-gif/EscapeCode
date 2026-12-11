@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c5d6ff070093924d9044447b682041f, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: EscapeCode::EscapeCode.GameConfig
+  levels:
+  - number: 1
+    sceneName: Level01
+    titleKey: level1.title
+    preview: {fileID: 21300000, guid: a3f9dcae62d248a4fb57845ac87de4d9, type: 3}
+    map: {fileID: 4900000, guid: 635efec970c66c14e9405db8376ea901, type: 3}
+  - number: 2
+    sceneName: Level02
+    titleKey: level2.title
+    preview: {fileID: 21300000, guid: ce1e39b1f731a69479ef5f9e0fd94cc2, type: 3}
+    map: {fileID: 4900000, guid: abbd98ca19cfce84fb31073c23349256, type: 3}
+  - number: 3
+    sceneName: Level03
+    titleKey: level3.title
+    preview: {fileID: 21300000, guid: 0bca211b11a4ed14283378e4f11af546, type: 3}
+    map: {fileID: 4900000, guid: 3a47a9ca46ead5a4799e24a16a76d19a, type: 3}
+  - number: 4
+    sceneName: Level04
+    titleKey: level4.title
+    preview: {fileID: 21300000, guid: 775ea91866637ae45b231ba1d4f7eb7e, type: 3}
+    map: {fileID: 4900000, guid: 74049a4e2c7056f41a495c14b87aa7d5, type: 3}
+  - number: 5
+    sceneName: Level05
+    titleKey: level5.title
+    preview: {fileID: 21300000, guid: 21c61e492cf363744a1a84bfe85aaa02, type: 3}
+    map: {fileID: 4900000, guid: da24e0a95e3648447a4fe389b6299894, type: 3}
+  localizationTable: {fileID: 4900000, guid: ac5e8ffeb3739944ca6291470b180907, type: 3}
+  font: {fileID: 11400000, guid: 4abbc10cc0166f24c9412ac7c1a461f2, type: 2}
+  titleFont: {fileID: 11400000, guid: e721b5493571ddc429bc42bde57c9903, type: 2}
+  particleSprite: {fileID: 21300000, guid: 6e2e7d4f73574ab449e046ff89dc4281, type: 3}
+  glowSprite: {fileID: 21300000, guid: 0b557386a90118b42881be19a4b90168, type: 3}
+  fx:
+    chipSparkle:
+    - {fileID: 21300000, guid: c2511f1c1806f524ca3a0cb256249400, type: 3}
+    - {fileID: 21300000, guid: 72f51863e4b7fdb4b9bf3190a36e5b55, type: 3}
+    - {fileID: 21300000, guid: 131cc5a0bcd86344ebf02e0370bdae21, type: 3}
+    - {fileID: 21300000, guid: 673eb2e430c7c3245b1195ba2cd15730, type: 3}
+    chipCollect:
+    - {fileID: 21300000, guid: c4f19cd3ebff7b040a1ac5c251dfb6dc, type: 3}
+    - {fileID: 21300000, guid: 818c3d2889890684282fbbf71a5dd917, type: 3}
+    - {fileID: 21300000, guid: 2cf04ef49e83d3040983a2cfd2deb454, type: 3}
+    - {fileID: 21300000, guid: d72c500ff208c4840bc9c994579e3ec9, type: 3}
+    - {fileID: 21300000, guid: 1f77d6ec09d34f847aaa09cd565ce255, type: 3}
+    - {fileID: 21300000, guid: 2dac0fb7c57fe5b43b3592db08e7f3e5, type: 3}
+    droneCollision:
+    - {fileID: 21300000, guid: 5b8eee0ab828e864babc9f5ad91e2e6d, type: 3}
+    - {fileID: 21300000, guid: 415e0d67f49fcc44489a04704811c39b, type: 3}
+    - {fileID: 21300000, guid: 54caf85a24d809c419be09a5b42c58a4, type: 3}
+    - {fileID: 21300000, guid: 8598f547437047740b1c5f2974b6bb6f, type: 3}
+    - {fileID: 21300000, guid: 610976666590f7442886a8af79550e6e, type: 3}
+    - {fileID: 21300000, guid: fbcea67871374c149ad5cf6da96ffbe2, type: 3}
+    plateActivation:
+    - {fileID: 21300000, guid: d063578472403794ca47ca3edc0c91dd, type: 3}
+    - {fileID: 21300000, guid: d9e8dbda1387aac4e98b2c2b06677890, type: 3}
+    - {fileID: 21300000, guid: b64ea73d065b8e84c8a910a38f01e7f4, type: 3}
+    - {fileID: 21300000, guid: ed00f7c87101a084eb93ed2a9405b33f, type: 3}
+    finalEscape:
+    - {fileID: 21300000, guid: 1ef918e7c59905f4b95bba417a139c9b, type: 3}
+    - {fileID: 21300000, guid: 205022946169ea14e9af116fe7fe9fe6, type: 3}
+    - {fileID: 21300000, guid: db43b60cb1bb03c439043cec0fe33911, type: 3}
+    - {fileID: 21300000, guid: 59d721aa563adfe4aa597e1b1fe69061, type: 3}
+    - {fileID: 21300000, guid: f69475fc110719c44a16a65d17229888, type: 3}
+    - {fileID: 21300000, guid: 8769560248b36c447970bc3fe17c95a5, type: 3}
+    - {fileID: 21300000, guid: 69c03efcf82b9f745850b221008abcb8, type: 3}
+    - {fileID: 21300000, guid: 575458c83a6f90a4d9c0130d8d196668, type: 3}
+  audio:
+    uiHover: {fileID: 8300000, guid: bdbb38aad03fd5a49ba6b1f346a5b4b6, type: 3}
+    uiClick: {fileID: 8300000, guid: a640c05495d7db0409443fef78f71949, type: 3}
+    uiBack: {fileID: 8300000, guid: 906e9f9857d83f941ae569e47ee3581f, type: 3}
+    footstep: {fileID: 8300000, guid: 1968a51a2d2726d4c99596ce7bdf0d88, type: 3}
+    chipCollect: {fileID: 8300000, guid: 60fc9a98859f6fe4c8ea5347e28aed05, type: 3}
+    cratePush: {fileID: 8300000, guid: ad65e5a3288b8bc468f3e5fa734b0447, type: 3}
+    plateOn: {fileID: 8300000, guid: e16fe5e955139a14c8cb14544c23d31b, type: 3}
+    plateOff: {fileID: 8300000, guid: ecb975c97ed22fd4d98eaee587586864, type: 3}
+    gateOpen: {fileID: 8300000, guid: 4fed3b3ecafe19941bac89ef5cb59d25, type: 3}
+    gateClose: {fileID: 8300000, guid: 1ff00b34418a157438ccf0b4fa619a4f, type: 3}
+    droneHum: {fileID: 8300000, guid: b7105a65838291644a63dbffcda41a1a, type: 3}
+    droneAlert: {fileID: 8300000, guid: 301968472346dfb41bd273fa66cf2aeb, type: 3}
+    timerWarning: {fileID: 8300000, guid: 4b0f76feb16e0be4983e0594aa279418, type: 3}
+    failure: {fileID: 8300000, guid: b2588cc5d78454e47822b43a27f4d118, type: 3}
+    levelComplete: {fileID: 8300000, guid: ff6dbc7bedf9819459800a0c465a78be, type: 3}
+    victoryJingle: {fileID: 8300000, guid: 3d7910e82a9587e41989d13de9dadba1, type: 3}
+    pause: {fileID: 8300000, guid: 9ffdef75ba6e6ff488a06b003d1c9b0c, type: 3}
+    musicMenu: {fileID: 8300000, guid: b4d8ff9f0a1201d4b8bfa28d2a9aaeb5, type: 3}
+    musicGameplay: {fileID: 8300000, guid: 46339b0ce9ff6384296f00a7c468c339, type: 3}
+    musicVictory: {fileID: 8300000, guid: 898f7298a6467de40ba0d4fcbc23a2ce, type: 3}

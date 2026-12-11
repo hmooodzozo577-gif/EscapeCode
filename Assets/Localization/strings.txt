@@ -1,0 +1,111 @@
+key	en	ar
+# ---------------------------------------------------------------- main menu
+menu.play	Play	العب
+menu.level_select	Level Select	اختيار المرحلة
+menu.settings	Settings	الإعدادات
+menu.quit	Quit	خروج
+menu.subtitle	Escape the security facility, one puzzle at a time.	اهرب من المنشأة الأمنية، لغزا تلو الآخر.
+menu.continue_hint	Next: Level {0}	التالي: المرحلة {0}
+menu.new_game_hint	Start your escape	ابدأ رحلة الهروب
+menu.all_complete	All chambers cleared!	تم اجتياز جميع الغرف!
+menu.footer	Version 1.0 · Developed by Mohammed Ziyad	الإصدار 1.0 · تطوير محمد زياد
+menu.quit_confirm	Quit EscapeCode?	هل تريد الخروج من EscapeCode؟
+lang.switch	العربية	English
+# ---------------------------------------------------------------- story
+story.title	SYSTEM REBOOT	إعادة تشغيل النظام
+story.text	ECHO, a small maintenance robot, wakes up inside a sealed security facility. The automated defense system has locked every exit.\nCollect the code chips, power the mechanisms and slip past the drones to escape all five security chambers.	يستيقظ ECHO، الروبوت الصغير المخصص للصيانة، داخل منشأة أمنية مغلقة. لقد أغلق نظام الحماية الآلي جميع المخارج.\nاجمع رقائق الشيفرة، وشغل الأنظمة الميكانيكية، وتجنب طائرات الأمن للهروب من غرف الأمن الخمس.
+story.begin	Begin Escape	ابدأ الهروب
+story.skip	Skip	تخطي
+# ---------------------------------------------------------------- levels
+level.label	LEVEL {0}	المرحلة {0}
+level.press_start	Press any key to start	اضغط أي زر للبدء
+level1.title	The First Key	المفتاح الأول
+level1.intro	Systems online. Learn to move, then grab the code chip to unlock the gate.	الأنظمة تعمل. تعلم الحركة ثم اجمع رقاقة الشيفرة لفتح البوابة.
+level1.objective	Collect the code chip, then reach the gate.	اجمع رقاقة الشيفرة ثم توجه إلى البوابة.
+level2.title	Pressure Protocol	بروتوكول الضغط
+level2.intro	This gate is wired to a pressure plate. Push the crate onto it.	هذه البوابة متصلة بلوحة ضغط. ادفع الصندوق فوقها.
+level2.objective	Push the crate onto the pressure plate.	ادفع الصندوق إلى لوحة الضغط.
+level3.title	Security Patrol	دورية الأمن
+level3.intro	A security drone patrols this chamber. Stay out of its red scan cone and its warning ring.	طائرة أمنية تقوم بدورية في هذه الغرفة. ابق خارج مخروط المسح الأحمر وحلقة الإنذار حولها.
+level3.objective	Collect the chip. Stay out of the drone's sight.	اجمع الرقاقة وابق بعيدا عن رصد الطائرة.
+level4.title	Countdown Escape	الهروب قبل انتهاء الوقت
+level4.intro	Lockdown in 25 seconds! Grab the chip and reach the exit before time runs out.	إغلاق شامل خلال 25 ثانية! اجمع الرقاقة واصل إلى المخرج قبل انتهاء الوقت.
+level4.objective	Get the chip and escape before time runs out.	اجمع الرقاقة واهرب قبل انتهاء الوقت.
+level5.title	Final Override	التجاوز النهائي
+level5.intro	The final gate needs two chips and a powered plate. Watch out for the drone!	البوابة النهائية تحتاج إلى رقاقتين ولوحة ضغط مفعلة. احذر من طائرة الأمن!
+level5.objective	Collect 2 chips and activate the plate.	اجمع رقاقتين وفعل لوحة الضغط.
+# ---------------------------------------------------------------- HUD and objectives
+hud.objective	OBJECTIVE	الهدف
+hud.move	Move	تحرك
+hud.pause	Pause	إيقاف
+hud.restart	Restart	إعادة
+objective.chip	Collect the code chip	اجمع رقاقة الشيفرة
+objective.chips	Collect the code chips ({0}/{1})	اجمع رقائق الشيفرة ({0}/{1})
+objective.plate	Push the crate onto the pressure plate	ادفع الصندوق إلى لوحة الضغط
+objective.exit	Gate unlocked! Walk through the open gate.	فتحت البوابة! اعبر البوابة المفتوحة.
+# ---------------------------------------------------------------- contextual hints
+hint.move	Use W A S D or the arrow keys to move.	استخدم مفاتيح W A S D أو الأسهم للتحرك.
+hint.collect_chip	Walk over the glowing chip to collect it.	امش فوق الرقاقة المضيئة لجمعها.
+hint.reach_exit	Gate unlocked! Walk through the open gate.	فتحت البوابة! اعبر البوابة المفتوحة.
+hint.crate	Walk into the crate to push it.	امش نحو الصندوق لدفعه.
+hint.plate	A crate moves one tile per push. Line it up with the plate.	يتحرك الصندوق خانة واحدة مع كل دفعة. اجعله على خط لوحة الضغط.
+hint.restart	Stuck? Press R to restart.	عالق؟ اضغط R لإعادة المحاولة.
+hint.drone	The red cone and ring are the drone's sight. Cross behind it!	المخروط والحلقة الحمراء هما مجال رصد الطائرة. اعبر من خلفها!
+hint.timer	25 seconds! Get the chip and run for the gate.	25 ثانية! احصل على الرقاقة واركض نحو البوابة.
+hint.hurry	15 seconds left!	تبقت 15 ثانية!
+hint.final	Final gate: 2 chips + plate	البوابة النهائية: رقاقتان + لوحة الضغط
+hint.drone_crate	Careful! Time your pushes around the drone's patrol.	انتبه! اختر توقيت الدفع بعيدا عن مسار الطائرة.
+hint.plate_ok	Plate powered!	تم تشغيل لوحة الضغط!
+hint.all_chips	Both chips collected!	تم جمع الرقاقتين!
+hint.final_exit	Override complete! The final gate is open!	اكتمل التجاوز! البوابة النهائية مفتوحة!
+# ---------------------------------------------------------------- pause
+pause.title	PAUSED	إيقاف مؤقت
+pause.resume	Resume	استئناف
+pause.restart	Restart Level	إعادة المرحلة
+pause.main_menu	Main Menu	القائمة الرئيسية
+pause.confirm_menu	Return to the main menu? Progress in this room will be lost.	العودة إلى القائمة الرئيسية؟ سيضيع تقدمك في هذه الغرفة.
+# ---------------------------------------------------------------- failure
+fail.title	ACCESS DENIED	تم رفض الوصول
+fail.reason.drone	A security drone spotted ECHO!	رصدت طائرة الأمن ECHO!
+fail.reason.time	Time is up! The chamber is in lockdown.	انتهى الوقت! تم إغلاق الغرفة.
+fail.tip.drone	Tip: wait two rows away from the lane, then cross right behind the drone.	تلميح: انتظر على بعد صفين من المسار، ثم اعبر خلف الطائرة مباشرة.
+fail.tip.time	Tip: the chip is on the far right. Plan the route before you run.	تلميح: الرقاقة في أقصى اليمين. خطط للمسار قبل أن تركض.
+fail.retry	Try again	حاول مرة أخرى
+# ---------------------------------------------------------------- level complete
+complete.title	LEVEL COMPLETE	اكتملت المرحلة
+complete.subtitle	Level {0} complete	اكتملت المرحلة {0}
+complete.stats	Chips {0}/{1}  ·  Time {2}	الرقائق {0}/{1}  ·  الوقت {2}
+complete.stats_time	Time {0}	الوقت {0}
+complete.next	Next Level	المرحلة التالية
+complete.replay	Replay	إعادة اللعب
+complete.final_title	FACILITY OVERRIDE	تجاوز المنشأة
+complete.final_subtitle	All five security chambers cleared!	تم اجتياز غرف الأمن الخمس!
+complete.escape	Escape!	اهرب!
+# ---------------------------------------------------------------- victory
+victory.kicker	Facility cleared	تم الخروج من المنشأة
+victory.title	You Escaped!	نجحت في الهروب!
+victory.text	ECHO overrode the final gate and made it out of the facility.\nThanks for playing EscapeCode!	تجاوز ECHO البوابة النهائية وخرج من المنشأة بأمان.\nشكرا لك على لعب EscapeCode!
+victory.replay	Replay Game	إعادة اللعبة
+# ---------------------------------------------------------------- level select
+levelselect.title	SELECT A LEVEL	اختر المرحلة
+levelselect.hint	Finish a level to unlock the next one.	أكمل المرحلة الحالية لفتح المرحلة التالية.
+levelselect.locked	Locked	مقفلة
+levelselect.completed	Completed	مكتملة
+levelselect.available	Ready to play	جاهزة للعب
+# ---------------------------------------------------------------- settings
+settings.title	SETTINGS	الإعدادات
+settings.language	Language	اللغة
+settings.master	Master Volume	مستوى الصوت العام
+settings.music	Music Volume	مستوى الموسيقى
+settings.sfx	Sound Effects	المؤثرات الصوتية
+settings.fullscreen	Fullscreen	ملء الشاشة
+settings.resolution	Resolution	دقة الشاشة
+settings.reset	Reset Progress	إعادة تعيين التقدم
+settings.reset_confirm	This erases all completed levels. Continue?	سيؤدي هذا إلى مسح جميع المراحل المكتملة. هل تريد المتابعة؟
+settings.reset_done	Progress has been reset.	تمت إعادة تعيين التقدم.
+lang.en	English	English
+lang.ar	العربية	العربية
+# ---------------------------------------------------------------- common
+common.back	Back	رجوع
+common.yes	Yes	نعم
+common.no	No	لا

@@ -1,0 +1,206 @@
+{
+  "level": 4,
+  "name": "Countdown Escape",
+  "gridSize": [
+    20,
+    11
+  ],
+  "tileSize": 32,
+  "coordinateSystem": "Unity Tilemap cells, origin bottom-left; world centre of cell (x,y) = (x + 0.5, y + 0.5) with PPU 32",
+  "camera": {
+    "type": "Orthographic + Pixel Perfect Camera",
+    "assetsPPU": 32,
+    "referenceResolution": [
+      640,
+      360
+    ],
+    "position": [
+      10,
+      5.5,
+      -10
+    ]
+  },
+  "legend": {
+    "#": "wall (autotile cap or face)",
+    "L": "wall face: light strip",
+    "M": "wall face: monitor",
+    "E": "wall face: electronics panel",
+    "P": "wall face: vent",
+    "S": "wall face: security panel",
+    "G": "gate cells",
+    ".": "floor",
+    ",": "floor alternate",
+    "=": "metal floor / drone track",
+    "~": "cable floor",
+    "v": "vent floor",
+    "h": "hazard stripes",
+    "x": "exit marking",
+    "s": "spawn marking",
+    "u": "arrow up",
+    "r": "arrow right",
+    "d": "arrow down",
+    "l": "arrow left",
+    " ": "void"
+  },
+  "mapRowsTopToBottom": [
+    "#########GG#########",
+    "#L#E##L#SGGS#L##E#L#",
+    "#........xx........#",
+    "#..................#",
+    "#....#L###M####L####",
+    "#............#.....#",
+    "#.......#..........#",
+    "##L###E####L###....#",
+    "#......#...........#",
+    "#.s.........#......#",
+    "####################"
+  ],
+  "objects": [
+    {
+      "t": "echo",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "t": "chip",
+      "x": 18,
+      "y": 5
+    },
+    {
+      "t": "gate",
+      "x": 9,
+      "y": 10
+    },
+    {
+      "t": "rack",
+      "x": 18,
+      "y": 8
+    },
+    {
+      "t": "console",
+      "x": 13,
+      "y": 8
+    }
+  ],
+  "timerSeconds": 60,
+  "exitCell": [
+    9,
+    8
+  ],
+  "solutionRoute": [
+    {
+      "cell": [
+        2,
+        1
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        11,
+        1
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        11,
+        2
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        16,
+        2
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        16,
+        4
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        18,
+        4
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        18,
+        5
+      ],
+      "note": "Collect the code chip"
+    },
+    {
+      "cell": [
+        14,
+        5
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        14,
+        4
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        9,
+        4
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        9,
+        5
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        2,
+        5
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        2,
+        7
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        9,
+        7
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        9,
+        8
+      ],
+      "note": "Exit before the timer ends"
+    }
+  ],
+  "qc": {
+    "ok": true,
+    "errors": [],
+    "notes": [
+      "timer 60 s, optimal walk 12.0 s (20% of the timer)"
+    ],
+    "steps": 48,
+    "secs": 12
+  }
+}

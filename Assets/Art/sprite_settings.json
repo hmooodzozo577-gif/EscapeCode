@@ -1,0 +1,2316 @@
+{
+ "gameplayPixelsPerUnit": 32,
+ "uiPixelsPerUnit": 33.333,
+ "files": [
+  {
+   "path": "Assets/Art/Branding/app_icon_256.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/cover_keyart_1920x1080.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/level_05_solved.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/loading_1920x1080.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/logo_mark.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/logo_mark_x4.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/logo_mark_x8.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/logo_primary_dark.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/logo_primary_light.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/robot_icon_512.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/splash_1920x1080.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Branding/title_treatment.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_collect_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_collect_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_collect_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_collect_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_collect_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_collect_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_damage_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_damage_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_damage_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_damage_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_damage_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_damage_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_down_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_down_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_down_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_down_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_down_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_down_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_left_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_left_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_left_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_left_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_left_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_left_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_right_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_right_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_right_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_right_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_right_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_right_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_up_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_up_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_up_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_up_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_up_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_idle_up_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_shadow.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_victory_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_victory_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_victory_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_victory_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_victory_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_victory_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_victory_07.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_victory_08.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_down_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_down_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_down_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_down_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_down_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_down_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_left_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_left_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_left_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_left_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_left_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_left_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_right_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_right_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_right_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_right_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_right_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_right_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_up_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_up_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_up_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_up_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_up_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/ECHO/echo_walk_up_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_alert_01.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_alert_02.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_alert_03.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_alert_04.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_cone.png",
+   "pivot": [
+    0.5,
+    1.0
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_cone_left.png",
+   "pivot": [
+    1.0,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_cone_right.png",
+   "pivot": [
+    0.0,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_hover_01.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_hover_02.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_hover_03.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_hover_04.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_idle_01.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_idle_02.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_patrol_left_01.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_patrol_left_02.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_patrol_left_03.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_patrol_left_04.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_patrol_right_01.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_patrol_right_02.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_patrol_right_03.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_patrol_right_04.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_drone_shadow.png",
+   "pivot": [
+    0.5,
+    0.19
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_warning_light_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_warning_light_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_warning_light_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Characters/SecurityDrone/security_warning_light_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_chip_sparkle_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_chip_sparkle_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_chip_sparkle_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_chip_sparkle_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_drone_collision_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_drone_collision_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_drone_collision_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_drone_collision_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_drone_collision_05.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_drone_collision_06.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_exit_glow_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_exit_glow_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_exit_glow_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_exit_glow_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_final_escape_01.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_final_escape_02.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_final_escape_03.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_final_escape_04.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_final_escape_05.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_final_escape_06.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_final_escape_07.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_final_escape_08.png",
+   "pivot": [
+    0.5,
+    0.14
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_plate_activation_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_plate_activation_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_plate_activation_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_plate_activation_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_timer_warning_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Effects/fx_timer_warning_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Environment/Decorations/decor_console.png",
+   "pivot": [
+    0.0,
+    0.0
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Environment/Decorations/decor_machine.png",
+   "pivot": [
+    0.0,
+    0.0
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Environment/Decorations/decor_server_rack.png",
+   "pivot": [
+    0.0,
+    0.0
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_collect_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_collect_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_collect_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_collect_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_collect_05.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_collect_06.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_idle_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_idle_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_idle_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_idle_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_idle_05.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/CodeChips/code_chip_idle_06.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Crates/crate.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Crates/crate_highlight.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Crates/crate_push_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Crates/crate_push_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Crates/crate_push_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_closing_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_closing_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_closing_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_closing_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_closing_05.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_closing_06.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_final_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_final_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_final_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_final_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_locked.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_open.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_opening_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_opening_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_opening_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_opening_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_opening_05.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_opening_06.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Gates/security_gate_unlocked.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/arrow_tutorial_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/arrow_tutorial_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/arrow_tutorial_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/arrow_tutorial_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/marker_exit_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/marker_exit_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/marker_objective_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/marker_objective_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/marker_objective_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/marker_objective_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/marker_spawn_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/Markers/marker_spawn_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_active.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_inactive.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_light_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_light_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_press_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_press_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_press_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_press_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_release_01.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_release_02.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_release_03.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/InteractiveObjects/PressurePlates/pressure_plate_release_04.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_danger_disabled.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_danger_hover.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_danger_normal.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_danger_pressed.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_primary_disabled.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_primary_hover.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_primary_normal.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_primary_pressed.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_secondary_disabled.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_secondary_hover.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_secondary_normal.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_button_secondary_pressed.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_dialog.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    12,
+    12,
+    22,
+    16
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_level_card_completed.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_level_card_locked.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_level_card_unlocked.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_notification.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_panel.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_progress_bg.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_progress_fill.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_slider_fill.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_slider_handle.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_slider_track.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_toggle_off.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Common/ui_toggle_on.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/HUD/ui_warning_vignette.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_back.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_check.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_chip.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_fail.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_fullscreen.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_home.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_language.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_lock.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_music.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_pause.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_play.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_restart.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_settings.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_sound.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_timer.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_unlock.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Icons/icon_warning.png",
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "border": [],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/UI/Previews/level_01_preview.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/UI/Previews/level_02_preview.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/UI/Previews/level_03_preview.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/UI/Previews/level_04_preview.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/UI/Previews/level_05_preview.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Generated/glow_soft.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Generated/ui_divider.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  },
+  {
+   "path": "Assets/Art/Generated/ui_keycap.png",
+   "pivot": [],
+   "border": [
+    4,
+    5,
+    4,
+    4
+   ],
+   "filter": "point"
+  },
+  {
+   "path": "Assets/Art/Generated/vignette.png",
+   "pivot": [],
+   "border": [],
+   "filter": "bilinear"
+  }
+ ]
+}

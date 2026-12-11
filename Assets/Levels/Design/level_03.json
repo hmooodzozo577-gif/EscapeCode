@@ -1,0 +1,180 @@
+{
+  "level": 3,
+  "name": "Security Patrol",
+  "gridSize": [
+    20,
+    11
+  ],
+  "tileSize": 32,
+  "coordinateSystem": "Unity Tilemap cells, origin bottom-left; world centre of cell (x,y) = (x + 0.5, y + 0.5) with PPU 32",
+  "camera": {
+    "type": "Orthographic + Pixel Perfect Camera",
+    "assetsPPU": 32,
+    "referenceResolution": [
+      640,
+      360
+    ],
+    "position": [
+      10,
+      5.5,
+      -10
+    ]
+  },
+  "legend": {
+    "#": "wall (autotile cap or face)",
+    "L": "wall face: light strip",
+    "M": "wall face: monitor",
+    "E": "wall face: electronics panel",
+    "P": "wall face: vent",
+    "S": "wall face: security panel",
+    "G": "gate cells",
+    ".": "floor",
+    ",": "floor alternate",
+    "=": "metal floor / drone track",
+    "~": "cable floor",
+    "v": "vent floor",
+    "h": "hazard stripes",
+    "x": "exit marking",
+    "s": "spawn marking",
+    "u": "arrow up",
+    "r": "arrow right",
+    "d": "arrow down",
+    "l": "arrow left",
+    " ": "void"
+  },
+  "mapRowsTopToBottom": [
+    "#########GG#########",
+    "#M##L##ESGGSE##L##M#",
+    "#........xx........#",
+    "#.s................#",
+    "#.....#......#.....#",
+    "#h================h#",
+    "#.....#......#.....#",
+    "#..................#",
+    "#..................#",
+    "#=~~~............~=#",
+    "####################"
+  ],
+  "objects": [
+    {
+      "t": "echo",
+      "x": 2,
+      "y": 7
+    },
+    {
+      "t": "chip",
+      "x": 16,
+      "y": 2
+    },
+    {
+      "t": "drone",
+      "x": 9,
+      "y": 5,
+      "face": "left",
+      "patrol": [
+        [
+          2,
+          5
+        ],
+        [
+          17,
+          5
+        ]
+      ]
+    },
+    {
+      "t": "gate",
+      "x": 9,
+      "y": 10
+    },
+    {
+      "t": "rack",
+      "x": 18,
+      "y": 8
+    },
+    {
+      "t": "console",
+      "x": 13,
+      "y": 8
+    }
+  ],
+  "timerSeconds": null,
+  "exitCell": [
+    10,
+    8
+  ],
+  "solutionRoute": [
+    {
+      "cell": [
+        2,
+        7
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        3,
+        7
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        3,
+        6
+      ],
+      "note": "Wait until the drone has passed"
+    },
+    {
+      "cell": [
+        3,
+        2
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        16,
+        2
+      ],
+      "note": "Collect the code chip"
+    },
+    {
+      "cell": [
+        16,
+        4
+      ],
+      "note": "Wait, then cross the lane"
+    },
+    {
+      "cell": [
+        16,
+        7
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        10,
+        7
+      ],
+      "note": null
+    },
+    {
+      "cell": [
+        10,
+        8
+      ],
+      "note": "Exit through the gate"
+    }
+  ],
+  "qc": {
+    "ok": true,
+    "errors": [],
+    "notes": [
+      "drone lane crossed 2 time(s); each crossing follows a wait step"
+    ],
+    "steps": 31,
+    "secs": 7.8
+  }
+}
